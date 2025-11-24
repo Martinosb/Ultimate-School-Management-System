@@ -1,0 +1,46 @@
+We want to build a new feature called Teacher's Golden Leaderboard. 
+The objective of this new feature is enable adminstrators to award points to 
+teachers based on certain categories. The points the admins will appear 
+to the teachers( in their class dashboard as a leaderboard). The same 
+leaderboard will be seen in each class's portal so that the teachers can 
+view the leaderboard. 
+
+This is the details. 
+Create a Glass Card with the name Teacher's Leaderboard  on the admins dashboard that will contain everythinig 
+needed to manage the teachers performance rating. 
+
+This is the structure of the Teacher's Leaderboard
+
+Teacher_Leaderboard_System/
+│
+├── Register_Teacher/
+│   ├── name
+│   └── email and upload of profile picture
+│
+├── Parameters/
+│   ├── Add_Parameter/ eg 
+│      ├── Punctuality
+│      ├── Class_Competence
+│      └── (Other future parameters...)
+│   
+│
+├── Vote_Teacher/
+│   ├── Choose_Teacher
+│   ├── Select_Parameter
+│   └── Award_Points
+│
+├── Leaderboard/
+│   ├
+│   └── Rankings (sorted by total points)
+
+
+Teachers will also have the Teacher's leaderboard on their dashboard and they can use to view the leaderboard.
+Whenever an admin award a teacher some points the changes will apply will be visible to all. The leaderboard will reflect the changes instantly. Also whenever an admin award a point to a teacher, an email will be sent to all the teachers who have registered using the email the used to register.
+
+
+
+Ensure mobile first ui design and follow the beautiful design language we have been using.I have attached a screenshot of  how i want the leaderboard to look like on mobile.
+
+Use Supabse MCP to create the needed database to store the teachers details and their point and also to store the profile picture they upload.
+
+Take your time and buld it one step at a time. 

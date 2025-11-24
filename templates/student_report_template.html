@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Progress Report Template</title>
+  <style>
+    /* Global Reset */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; background: #f5f5f5; padding: 20px; }
+    .report { width: 800px; margin: 0 auto; background: #fff; border: 4px solid #800080; padding: 20px; }
+
+    /* Header Section */
+    .header { display: flex; align-items: center; justify-content: space-between; border-bottom: 2px solid #ccc; padding-bottom: 10px; }
+    .logo { width: 120px; height: 120px; background: #e0e0e0; display: flex; align-items: center; justify-content: center; font-size: 12px; color: #666; }
+    .school-details { text-align: center; flex: 1; }
+    .school-details h2 { font-size: 22px; color: #800080; text-decoration: underline; margin-bottom: 5px; }
+    .school-details p { font-size: 14px; }
+    .photo { width: 120px; height: 140px; background: #e0e0e0; display: flex; align-items: center; justify-content: center; font-size: 12px; color: #666; }
+
+    /* Title Bar */
+    .report-title { background: #800080; color: #fff; text-align: center; padding: 5px; font-weight: bold; margin: 10px 0; }
+    .report-title .class-name { text-decoration: underline; }
+
+    /* Info Rows */
+    .info-row { display: flex; justify-content: space-between; font-size: 14px; margin: 5px 0; }
+    .info-label { font-weight: bold; }
+    .info-value { flex: 1; border-bottom: 1px solid #000; margin-left: 5px; }
+
+    /* Score Table */
+    table { width: 100%; border-collapse: collapse; margin: 10px 0; }
+    th, td { border: 1px solid #000; padding: 6px; text-align: center; font-size: 13px; }
+    th { background: #d3c3a3; color: #333; }
+    td.placeholder { background: #f9f2e7; }
+
+    /* Summary Remarks */
+    .remarks { font-size: 14px; margin-top: 10px; }
+
+    /* Personality Development & Grades Criteria */
+    .bottom-section { display: flex; justify-content: space-between; margin-top: 10px; }
+    .personality, .criteria { width: 48%; }
+    .personality table, .criteria table { width: 100%; border-collapse: collapse; font-size: 12px; }
+    .personality th, .personality td, .criteria th, .criteria td { border: 1px solid #000; padding: 4px; }
+    .personality th { background: #f0f0f0; }
+    .criteria th { background: #800080; color: #fff; }
+    .criteria td { text-align: left; }
+
+    /* Attendance & Bill */
+    .attendance { font-size: 13px; margin-top: 10px; }
+    .bill { width: 100%; border-collapse: collapse; margin-top: 5px; font-weight: bold; }
+    .bill th, .bill td { border: 1px solid #000; padding: 6px; text-align: center; }
+    .bill th { background: #800080; color: #fff; }
+
+    /* Footer Note */
+    .note { font-size: 10px; text-align: center; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <div class="report">
+    <div class="header">
+      <div class="logo">Logo Placeholder</div>
+      <div class="school-details">
+        <h2>HERVA-NATHS MISSION SCHOOL</h2>
+        <p>POST OFFICE BOX 81, MAMPONG ASHANTI</p>
+        <p>TEL: 0247212654 | 0249864319</p>
+      </div>
+      <div class="photo">Photo Placeholder</div>
+    </div>
+
+    <div class="report-title">
+      <span class="class-name">[Class Name]</span> | PROGRESS REPORT
+    </div>
+
+    <!-- Student Info -->
+    <div class="info-row">
+      <span class="info-label">Name:</span><span class="info-value"></span>
+      <span class="info-label">Academic Year:</span><span class="info-value"></span>
+      <span class="info-label">Position:</span><span class="info-value"></span>
+    </div>
+    <div class="info-row">
+      <span class="info-label">Registered Class:</span><span class="info-value"></span>
+      <span class="info-label">VAC Date:</span><span class="info-value"></span>
+      <span class="info-label">Term:</span><span class="info-value"></span>
+    </div>
+    <div class="info-row">
+      <span class="info-label">Promoted To:</span><span class="info-value"></span>
+      <span class="info-label">No. on Roll:</span><span class="info-value"></span>
+      <span class="info-label">Next Term Begins:</span><span class="info-value"></span>
+    </div>
+
+    <!-- Scores Table -->
+    <table>
+      <thead>
+        <tr>
+          <th>SN</th><th>Subjects</th><th>Class Score 50%</th><th>Exam Score 50%</th><th>Total Score 100%</th><th>Grade</th><th>Position</th><th>Remarks</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>1.</td><td>English Language</td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td></tr>
+        <tr><td>2.</td><td>Mathematics</td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td></tr>
+        <tr><td>3.</td><td>Natural Science</td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td></tr>
+        <tr><td>4.</td><td>OWOP</td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td></tr>
+        <tr><td>5.</td><td>R.M.E</td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td></tr>
+        <tr><td>6.</td><td>Asante Twi</td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td></tr>
+        <tr><td>7.</td><td>History</td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td></tr>
+        <tr><td>8.</td><td>Creative Arts</td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td></tr>
+        <tr><td>9.</td><td>Computing</td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td></tr>
+        <tr><td>10.</td><td>French</td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td><td class="placeholder"></td></tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <th colspan="2">Total</th>
+          <th class="placeholder"></th>
+          <th class="placeholder"></th>
+          <th class="placeholder"></th>
+          <th>--</th><th>--</th><th>--</th>
+        </tr>
+      </tfoot>
+    </table>
+
+    <!-- Summary Remarks -->
+    <div class="remarks">Summary Remarks (Academics): <span class="placeholder"></span></div>
+
+    <!-- Bottom Section -->
+    <div class="bottom-section">
+      <!-- Personality Development -->
+      <div class="personality">
+        <table>
+          <tr><th>Personality Development</th><th>Commendable</th><th>Not Encouraging</th><th>Needs Attention</th></tr>
+          <!-- Repeat rows -->
+          <tr><td>Work Habit</td><td></td><td></td><td></td></tr>
+          <tr><td>Honesty</td><td></td><td></td><td></td></tr>
+          <tr><td>Sociability</td><td></td><td></td><td></td></tr>
+          <tr><td>Neatness</td><td></td><td></td><td></td></tr>
+          <tr><td>Courtesy</td><td></td><td></td><td></td></tr>
+          <tr><td>Initiative</td><td></td><td></td><td></td></tr>
+          <tr><td>Punctuality</td><td></td><td></td><td></td></tr>
+        </table>
+      </div>
+      <!-- Grades Criteria -->
+      <div class="criteria">
+        <table>
+          <tr><th>Scores</th><th>Grade</th><th>Remarks</th></tr>
+          <tr><td>90-100</td><td>1</td><td>Highest</td></tr>
+          <tr><td>89-80</td><td>2</td><td>Higher</td></tr>
+          <tr><td>79-70</td><td>3</td><td>High</td></tr>
+          <tr><td>69-60</td><td>4</td><td>High Average</td></tr>
+          <tr><td>59-55</td><td>5</td><td>Average</td></tr>
+          <tr><td>54-50</td><td>6</td><td>Low Average</td></tr>
+          <tr><td>49-40</td><td>7</td><td>Low</td></tr>
+          <tr><td>39-35</td><td>8</td><td>Lower</td></tr>
+          <tr><td>34-01</td><td>9</td><td>Lowest</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <!-- Attendance & School Bill -->
+    <div class="attendance">Total Attendance: <span></span> | Present: <span></span> | Absent: <span></span> | Interest(s): <span></span></div>
+    <table class="bill">
+      <tr><th>Fees for Next Term</th><th>Arrears</th><th>Cadet Dues</th><th>Total</th></tr>
+      <tr><td>GHC <span></span></td><td>GHC <span></span></td><td>GHC <span></span></td><td>GHC <span></span></td></tr>
+    </table>
+
+    <!-- Footer Note -->
+    <div class="note">Note: Pupils who fail (below 50%) in any subject at end-of-year promotional exams will not be promoted.</div>
+  </div>
+</body>
+</html>
